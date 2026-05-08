@@ -1,0 +1,86 @@
+.hero{
+  width:100%;
+  height:100vh;
+
+  background-image:url("https://images.unsplash.com/photo-1506744038136-46273834b3fb");
+
+  background-size:cover;
+  background-position:center;
+
+  position:relative;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.overlay{
+  position:absolute;
+
+  width:100%;
+  height:100%;
+
+  background:rgba(0,0,0,0.55);
+}
+
+.hero-content{
+  position:relative;
+
+  z-index:2;
+
+  text-align:center;
+
+  color:white;
+
+  max-width:900px;
+
+  padding:20px;
+}
+
+.hero-content h1{
+  font-size:70px;
+  line-height:90px;
+
+  margin-bottom:20px;
+}
+
+.hero-content p{
+  font-size:20px;
+
+  margin-bottom:40px;
+
+  color:#e2e8f0;
+}
+
+.hero-buttons{
+  display:flex;
+  gap:20px;
+
+  justify-content:center;
+}
+
+.explore-btn,
+.sell-btn{
+  padding:16px 35px;
+
+  border-radius:12px;
+
+  font-size:18px;
+
+  transition:0.3s;
+}
+
+.explore-btn{
+  background:#2563eb;
+  color:white;
+}
+
+.sell-btn{
+  background:white;
+  color:#0f172a;
+}
+
+.explore-btn:hover,
+.sell-btn:hover{
+  transform:translateY(-4px);
+}

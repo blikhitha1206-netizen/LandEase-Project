@@ -1,0 +1,63 @@
+.hero {
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: url("https://images.unsplash.com/photo-1500382017468-9049fed747ef") no-repeat center/cover;
+  position: relative;
+}
+
+/* dark overlay */
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+  position: relative;
+  color: white;
+  text-align: center;
+  max-width: 700px;
+}
+
+.hero-content h1 {
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  margin-bottom: 25px;
+  opacity: 0.8;
+}
+
+/* search box */
+.search-box {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.search-box input {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  width: 200px;
+}
+
+.search-box button {
+  padding: 12px 18px;
+  border: none;
+  background: #00c896;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
